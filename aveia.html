@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Aveia 🌾 - Diagnóstico Agrícola</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container p { margin-bottom: 20px; }
+    .doenca {
+      background: #f1f8e9;
+      border-left: 6px solid #4caf50;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    }
+    .doenca img {
+      width: 76%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: block;
+      border: 5px solid #2e7d32;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    @media (max-width: 768px) {
+      .doenca img { height: 180px; }
+    }
+    @media (max-width: 480px) {
+      .doenca img { height: 140px; }
+    }
+    .doenca h3 { margin-top: 0; color: #4caf50; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 15px; }
+    h1 { text-align: center; margin-bottom: 20px; color: #4caf50; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Aveia 🌾</h1>
+    <p>A aveia é uma cultura de grande valor nutricional, utilizada para alimentação humana e animal. No entanto, está sujeita a diversas doenças causadas por fungos, bactérias e condições ambientais adversas. Abaixo estão listadas as principais doenças que afetam a aveia, com descrições completas para facilitar o diagnóstico e o manejo adequado.</p>
+
+    <!-- Doença 1 -->
+    <div class="doenca">
+      <img src="aveia.ferrugemdafolha.jpg" alt="Ferrugem da Folha">
+      <h3>Ferrugem da Folha (<i>Puccinia coronata</i>)</h3>
+      <p><strong>Por que acontece:</strong> O fungo se desenvolve sob condições de alta umidade e temperaturas moderadas, sendo favorecido por densidade de plantas e má ventilação no dossel.</p>
+      <p><strong>O que é:</strong> Doença fúngica que ataca principalmente as folhas, comprometendo o processo fotossintético e reduzindo a produtividade.</p>
+      <p><strong>Sintomas:</strong> Pequenas pústulas alaranjadas que evoluem para manchas escuras e quebradiças; folhas secam precocemente e caem.</p>
+      <p><strong>Solução e prevenção:</strong> Utilizar cultivares resistentes, realizar rotação de culturas e aplicar fungicidas preventivos em períodos favoráveis à infecção.</p>
+    </div>
+
+    <!-- Doença 2 -->
+    <div class="doenca">
+      <img src="aveia.ferrugemdocolmo.jpg" alt="Ferrugem do Colmo">
+      <h3>Ferrugem do Colmo (<i>Puccinia graminis</i>)</h3>
+      <p><strong>Por que acontece:</strong> É favorecida por períodos prolongados de molhamento e temperaturas amenas, especialmente na fase de enchimento de grãos.</p>
+      <p><strong>O que é:</strong> Doença causada por fungo biotrófico que invade colmos e bainhas, interferindo no transporte de seiva e na sustentação da planta.</p>
+      <p><strong>Sintomas:</strong> Lesões longas e escuras nos colmos e folhas, liberando esporos ferruginosos; em infecções severas, ocorre acamamento e morte prematura.</p>
+      <p><strong>Solução e prevenção:</strong> Evitar plantios muito densos, eliminar plantas voluntárias e aplicar fungicidas específicos no início da infecção.</p>
+    </div>
+
+    <!-- Doença 3 -->
+    <div class="doenca">
+      <img src="aveia.helmintosirose.jpg" alt="Helmintosporiose">
+      <h3>Helmintosporiose (<i>Drechslera avenae</i>)</h3>
+      <p><strong>Por que acontece:</strong> Alta umidade, orvalho persistente e presença de restos culturais contaminados favorecem a disseminação do fungo.</p>
+      <p><strong>O que é:</strong> Infecção fúngica foliar que compromete a área verde das folhas e pode atingir espiguetas e grãos.</p>
+      <p><strong>Sintomas:</strong> Manchas alongadas e escuras, com bordas avermelhadas e centro pálido; em casos severos, ocorre necrose total da folha.</p>
+      <p><strong>Solução e prevenção:</strong> Utilizar sementes sadias, tratar o material de plantio, aplicar fungicidas de forma preventiva e fazer rotação de culturas.</p>
+    </div>
+
+    <!-- Doença 4 -->
+    <div class="doenca">
+      <img src="aveia.manchamarrom.png" alt="Mancha-Marrom">
+      <h3>Mancha-Marrom (<i>Septoria avenae</i>)</h3>
+      <p><strong>Por que acontece:</strong> Condições de alta umidade e temperaturas entre 18 e 25 °C favorecem o desenvolvimento do fungo, especialmente em lavouras adensadas.</p>
+      <p><strong>O que é:</strong> Doença fúngica que ataca as folhas mais velhas, comprometendo a área fotossintética e reduzindo o enchimento de grãos.</p>
+      <p><strong>Sintomas:</strong> Manchas retangulares ou ovais de coloração marrom, com bordas mais escuras; as folhas podem secar de baixo para cima.</p>
+      <p><strong>Solução e prevenção:</strong> Eliminar restos culturais, promover boa ventilação na lavoura e realizar aplicações preventivas de fungicidas.</p>
+    </div>
+
+    <!-- Doença: Mancha do Halo Amarelado -->
+<div class="doenca">
+  <img src="aveia.halo.png" alt="Mancha do Halo Amarelado - Pseudomonas syringae pv. coronafaciens">
+  <h3>Mancha do Halo Amarelado (<i>Pseudomonas syringae</i> pv. <i>coronafaciens</i>)</h3>
+  <p><strong>Por que acontece:</strong> A infecção ocorre principalmente em condições de alta umidade, orvalho prolongado e temperaturas amenas. A bactéria é disseminada por respingos de chuva, vento e sementes contaminadas.</p>
+  <p><strong>O que é:</strong> Doença bacteriana que causa lesões foliares necróticas cercadas por halos cloróticos (amarelados), afetando severamente a capacidade fotossintética da planta e reduzindo o rendimento da lavoura.</p>
+  <p><strong>Sintomas:</strong> Manchas pequenas, circulares ou alongadas com centro marrom e halo amarelado ao redor. Em infecções severas, as lesões coalescem e causam morte parcial ou total das folhas.</p>
+  <p><strong>Solução e prevenção:</strong> Utilizar sementes certificadas e livres da bactéria, evitar irrigação por aspersão em períodos críticos, promover rotação de culturas e aplicar bactericidas à base de cobre, quando indicado. A eliminação de restos culturais também ajuda a reduzir a pressão da doença.</p>
+</div>
+
+
+    <!-- Doença 6 -->
+    <div class="doenca">
+      <img src="aveia.giberela.png" alt="Giberela">
+      <h3>Giberela (<i>Fusarium graminearum</i>)</h3>
+      <p><strong>Por que acontece:</strong> Períodos chuvosos e temperaturas entre 20 e 30 °C favorecem o desenvolvimento do fungo, especialmente na fase de floração.</p>
+      <p><strong>O que é:</strong> Doença que afeta principalmente as espigas, causando a deterioração dos grãos e a produção de micotoxinas nocivas.</p>
+      <p><strong>Sintomas:</strong> Espigas com grãos esbranquiçados e enrugados; em infecções severas, ocorre apodrecimento e queda prematura dos grãos.</p>
+      <p><strong>Solução e prevenção:</strong> Rotação de culturas, uso de sementes certificadas, controle químico preventivo e colheita no ponto ideal de maturação.</p>
+    </div>
+
+    <!-- Doença 7 -->
+    <div class="doenca">
+      <img src="aveia.carvao.png" alt="Carvão da Aveia">
+      <h3>Carvão da Aveia (<i>Ustilago avenae</i>)</h3>
+      <p><strong>Por que acontece:</strong> Transmitido principalmente por sementes contaminadas, sendo favorecido por alta umidade durante a germinação.</p>
+      <p><strong>O que é:</strong> Doença fúngica sistêmica que destrói o conteúdo dos grãos, transformando-os em massas escuras de esporos.</p>
+      <p><strong>Sintomas:</strong> Espigas com grãos escurecidos, cobertos por uma película prateada que se rompe liberando esporos; forte odor e baixa qualidade do grão.</p>
+      <p><strong>Solução e prevenção:</strong> Tratamento de sementes com fungicidas sistêmicos e uso de lotes livres de contaminação.</p>
+    </div>
+
+    <a href="index.html" style="margin-top:20px; display:inline-block;">⬅ Voltar</a>
+  </div>
+</body>
+</html>
